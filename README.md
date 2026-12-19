@@ -1,23 +1,7 @@
-# Higgs-Boson-Hybrid-Quantum-Machine-Learning
+# Hybrid quantum machine learning for Higgs signal classification
 
-![Quantum ML](https://img.shields.io/badge/Quantum-Machine_Learning-blue)
+[Open the Kaggle notebook](https://www.kaggle.com/code/leoashi/higgs-boson-quantum-machine-learning-hybrid-ml)
 
-This repository contains a Hybrid Quantum Machine Learning (QML) approach to classifying the Higgs Boson signal from background noise. 
+This repository links to an external experiment on separating Higgs signal events from background. The notebook and its runtime environment are hosted on Kaggle.
 
-## Overview
-* **Objective:** Detect the Higgs Boson using high-dimensional particle physics data.
-* **Architecture:** Hybrid Classical-Quantum Neural Network.
-* **Kaggle Notebook:** [View the full code and results here](https://www.kaggle.com/code/leoashi/higgs-boson-quantum-machine-learning-hybrid-ml)
-
-## Tech Stack
-* Python
-* TensorFlow / PyTorch
-* PennyLane / Qulacs
-* Scikit-Learn
-
-## Installation
-Clone the repository and install the dependencies:
-```bash
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-cd YOUR_REPO_NAME
-pip install -r requirements.txt
+For a separate study with code on GitHub, see [amplitude and angle encoding on ATLAS data](https://github.com/pharoh673/QNN_Heggs_bosons).
